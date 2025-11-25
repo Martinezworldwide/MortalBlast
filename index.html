@@ -1,0 +1,50 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mortal Bombat Arena</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "phaser": "https://esm.sh/phaser@3.70.0",
+          "scrollableCamera": "./scrollableCamera.js",
+          "characterSelect": "./characterSelect.js",
+          "characterConfig": "./characterConfig.js",
+          "gameScene": "./gameScene.js",
+          "player": "./player.js",
+          "enemy": "./enemy.js",
+          "bombManager": "./bombManager.js",
+          "grid": "./grid.js",
+          "blockManager": "./blockManager.js",
+          "powerUpManager": "./powerUpManager.js"
+        }
+      }
+    </script>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        overflow: hidden;
+        background: #1a1a2e;
+        font-family: 'Arial', sans-serif;
+      }
+      #phaser-game-container {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="phaser-game-container"></div>
+    <script type="module" src="./main.js"></script>
+    <script src="https://storage.googleapis.com/rosebud_staticfiles/ChatManager.js"></script>
+    <script src="https://storage.googleapis.com/rosebud_staticfiles/ImageGenerator.js"></script>
+    <script src="https://storage.googleapis.com/rosebud_staticfiles/ProgressLogger.js"></script>
+    <script src="https://storage.googleapis.com/rosebud_staticfiles/OGP.js"></script>
+  </body>
+</html>
+
